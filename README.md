@@ -36,31 +36,31 @@ Python 3.10 이상, 표준 라이브러리만 사용합니다. 설치 과정은 
 ## 실행 화면
 
 ### 거래 추가
-![add](images/add.png)
+![add](budget_app/images/add.png)
 
 ### 목록
-![list](images/list.png)
+![list](budget_app/images/list.png)
 
 ### 검색
-![search](images/search.png)
+![search](budget_app/images/search.png)
 
 ### 월별 요약과 예산
-![summary](images/summary.png)
+![summary](budget_app/images/summary.png)
 
 ### 카테고리
-![category](images/category.png)
+![category](budget_app/images/category.png)
 
 ### 수정
-![update](images/update.png)
+![update](budget_app/images/update.png)
 
 ### 삭제
-![delete](images/delete.png)
+![delete](budget_app/images/delete.png)
 
 ### 내보내기
-![export](images/export.png)
+![export](budget_app/images/export.png)
 
 ### 가져오기
-![import](images/import.png)
+![import](budget_app/images/import.png)
 
 
 ## 백업 (보너스)
