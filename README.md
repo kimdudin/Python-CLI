@@ -53,6 +53,9 @@ Python 3.10 이상, 표준 라이브러리만 사용합니다. 설치 과정은 
 ### 삭제
 ![delete](budget_app/images/delete.png)
 
+### 검색
+![search](budget_app/images/search.png)
+
 ### 내보내기
 ![export](budget_app/images/export.png)
 
