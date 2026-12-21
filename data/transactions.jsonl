@@ -1,0 +1,5 @@
+{"type": "expense", "date": "2026-12-21", "amount": 30000, "category": "food", "memo": "저녁", "tags": [], "id": "11ac39d565e4", "created_at": "2026-12-21T15:00:46.761714"}
+{"type": "income", "date": "2026-12-25", "amount": 1000000, "category": "salary", "memo": "코디세이", "tags": ["장학금"], "id": "77fb0d1f43d1", "created_at": "2026-12-21T15:05:12.267774"}
+{"type": "expense", "date": "2026-12-23", "amount": 18000, "category": "문화생활", "memo": "영화관", "tags": [], "id": "fe175eeb0e62", "created_at": "2026-12-21T15:46:39.231056"}
+{"type": "expense", "date": "2026-12-31", "amount": 29000, "category": "AI", "memo": "클로드 월 결제", "tags": ["구독료"], "id": "350ad3d64fd8", "created_at": "2026-12-21T15:48:05.060876"}
+{"type": "expense", "date": "2026-12-21", "amount": 8000, "category": "food", "memo": "점심", "tags": [], "id": "ee2b7cca2f93", "created_at": "2026-12-21T16:26:35.955473"}

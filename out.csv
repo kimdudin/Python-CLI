@@ -1,0 +1,6 @@
+date,type,category,amount,memo,tags
+2026-12-31,expense,AI,29000,클로드 월 결제,구독료
+2026-12-25,income,salary,1000000,코디세이,장학금
+2026-12-23,expense,문화생활,18000,영화관,
+2026-12-21,expense,food,8000,점심,
+2026-12-21,expense,food,30000,저녁,

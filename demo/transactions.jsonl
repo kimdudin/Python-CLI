@@ -1,0 +1,10 @@
+{"type": "expense", "date": "2026-12-31", "amount": 29000, "category": "AI", "memo": "클로드 월 결제", "tags": ["구독료"], "id": "c64077e2ea34", "created_at": "2026-12-21T16:33:44.913661"}
+{"type": "income", "date": "2026-12-25", "amount": 1000000, "category": "salary", "memo": "코디세이", "tags": ["장학금"], "id": "b65027ffb891", "created_at": "2026-12-21T16:33:44.913820"}
+{"type": "expense", "date": "2026-12-23", "amount": 18000, "category": "문화생활", "memo": "영화관", "tags": [], "id": "57f7d7a2a7ae", "created_at": "2026-12-21T16:33:44.913958"}
+{"type": "expense", "date": "2026-12-21", "amount": 8000, "category": "food", "memo": "점심", "tags": [], "id": "443a00e70496", "created_at": "2026-12-21T16:33:44.914152"}
+{"type": "expense", "date": "2026-12-21", "amount": 30000, "category": "food", "memo": "저녁", "tags": [], "id": "d17b1d0f6e89", "created_at": "2026-12-21T16:33:44.914348"}
+{"type": "expense", "date": "2026-12-31", "amount": 29000, "category": "AI", "memo": "클로드 월 결제", "tags": ["구독료"], "id": "cefe9610e723", "created_at": "2026-12-21T16:41:35.610985"}
+{"type": "income", "date": "2026-12-25", "amount": 1000000, "category": "salary", "memo": "코디세이", "tags": ["장학금"], "id": "17f8c309c787", "created_at": "2026-12-21T16:41:35.611111"}
+{"type": "expense", "date": "2026-12-23", "amount": 18000, "category": "문화생활", "memo": "영화관", "tags": [], "id": "5646a95504e3", "created_at": "2026-12-21T16:41:35.611209"}
+{"type": "expense", "date": "2026-12-21", "amount": 8000, "category": "food", "memo": "점심", "tags": [], "id": "2c6ebd2805a8", "created_at": "2026-12-21T16:41:35.611298"}
+{"type": "expense", "date": "2026-12-21", "amount": 30000, "category": "food", "memo": "저녁", "tags": [], "id": "61ba4366fa3e", "created_at": "2026-12-21T16:41:35.611383"}
