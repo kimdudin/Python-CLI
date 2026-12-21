@@ -2,6 +2,53 @@
 
 Python 3.10 이상, 표준 라이브러리만 사용합니다. 설치 과정은 없습니다.
 
+## 수행 항목
+
+### 필수 기능
+- [x] 거래 추가 (`add`)
+- [x] 거래 목록 (`list`)
+- [x] 거래 검색 (`search`)
+- [x] 월별 요약 (`summary`)
+- [x] 예산 설정/조회 (`budget`)
+- [x] 카테고리 관리 (`category`)
+- [x] 거래 수정 (`update`)
+- [x] 거래 삭제 (`delete`)
+- [x] 가져오기/내보내기 (`import` / `export`)
+
+### 공통 요구 사항
+- [x] JSONL 영구 저장 (파일 3개 이상 분리)
+- [x] dataclass 모델과 타입 힌트
+- [x] 제너레이터 기반 스트리밍 처리
+- [x] 데코레이터 (예외 처리, 시간 측정)
+- [x] 입력 검증, 오류 힌트와 종료 코드
+- [x] 모듈 분리
+
+### 보너스 과제
+- [x] 백업 (`backup`)
+- [x] 반복 내역 (`recurring`)
+- [x] 테이블 정렬 출력
+- [x] 원자적 저장
+
+## 프로젝트 구조
+
+```text
+.
+├── README.md
+└── budget_app/
+    ├── __init__.py
+    ├── __main__.py      # 실행 시작점
+    ├── cli.py           # 명령 해석, 입출력
+    ├── services.py      # 검색, 요약, CSV 등 업무 규칙
+    ├── repository.py    # 파일 읽기/쓰기
+    ├── models.py        # 데이터 구조, 값 검증
+    ├── extras.py        # 백업, 반복 내역
+    ├── formatter.py     # 표 정렬
+    ├── decorators.py    # 예외 처리, 시간 측정
+    ├── errors.py        # 사용자 오류 정의
+    └── images/          # 실행 화면
+```
+
+
 ## 실행
 
 `budget_app` 폴더가 있는 위치에서 실행합니다.
